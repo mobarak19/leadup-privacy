@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mobarak19.github.io/leadup-privacy/sitemap.xml
